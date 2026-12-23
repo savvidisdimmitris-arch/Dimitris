@@ -1,0 +1,3 @@
+<?php require_once __DIR__ . '/../includes/functions.php'; require_role('Member'); $pageTitle='Οι κρατήσεις μου'; include __DIR__ . '/../includes/header.php'; ?>
+<section class="panel"><span class="eyebrow">Μέλος</span><h1>Οι κρατήσεις μου</h1><p>H σελίδα έχει συνέχεια θα λειτουργήσει όταν  θα υλοποιηθεί στο Β' Μέρος.</p><a class="button" href="/library/public/dashboard.php">Dashboard</a></section>
+<?php include __DIR__ . '/../includes/footer.php'; ?>
